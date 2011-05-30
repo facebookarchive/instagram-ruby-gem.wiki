@@ -3,3 +3,4 @@
 - **Quotagram** [[http://quotagram.com/]]
 - **Teeny Tile** [[http://teenytile.com]] (in progress)
 - **InstaCity** [[http://instacity.ch]]
+- **NerdNearby** [[http://nerdnearby.com]]
