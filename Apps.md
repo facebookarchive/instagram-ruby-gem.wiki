@@ -5,3 +5,4 @@
 - **Teeny Tile** [[http://teenytile.com]] (in progress)
 - **NerdNearby** [[http://nerdnearby.com]]
 - **Beautigram** [[http://www.beautigram.com]]
+- **InstaSearches** [[http://instasearch.es]] (in progress)
