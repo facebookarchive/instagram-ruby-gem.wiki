@@ -8,3 +8,4 @@
 - **InstaSearches** [[http://instasearch.es]] (in progress)
 - **Fixgram** [[http://fixgram.com.br]] (in progress)
 - **Socialatte: ❤ Coffee** [[http://socialatte.com]] (in progress)
+- **Instasale:** [[http://instasale.co]] (in progress)
