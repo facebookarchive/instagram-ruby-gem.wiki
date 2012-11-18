@@ -2,7 +2,7 @@
 - **Yar** [[http://yar.com]] (in progress)
 - **Instagre.at** [[http://instagre.at]] (in progress)
 - **Quotagram** [[http://quotagram.com/]]
-- **Teeny Tile** [[http://teenytile.com]]
+- **ImageSnap** [[https://www.imagesnap.com/]]
 - **NerdNearby** [[http://nerdnearby.com]]
 - **Beautigram** [[http://www.beautigram.com]]
 - **InstaSearches** [[http://instasearch.es]] (in progress)
