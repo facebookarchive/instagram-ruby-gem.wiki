@@ -10,4 +10,4 @@
 - **Socialatte: ❤ Coffee** [[http://socialatte.com]] (in progress)
 - **Instasale:** [[http://instasale.co]] (in progress)
 - **LearnTribe** [[http://learntribe.com]] (in progress)
-- **Shayon.me** [[http://shayon.me] (personal-site) 
+- **Shayon.me** [[http://shayon.me]] (personal-site) 
