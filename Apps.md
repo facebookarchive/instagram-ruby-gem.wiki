@@ -1,4 +1,5 @@
 - **Instagame:** [[https://instaga.me]]  
+- **InstaWedding:** [[http://instawedding.herokuapp.com/]] (live wedding pictures)
 - **Yar** [[http://yar.com]] (in progress)
 - **Instagre.at** [[http://instagre.at]] (in progress)
 - **Quotagram** [[http://quotagram.com/]]
