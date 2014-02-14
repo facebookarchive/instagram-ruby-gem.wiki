@@ -21,4 +21,4 @@
 - **Nudge** [[http://www.getnudgeapp.com]]
 - **Chirpify** [[https://www.chirpify.com]]
 - **Iya Eko** [[http://www.iyaeko.com]]
-- **Gofreerev** [[https://dev1.gofreerev.com]] (in progress)
+- **Gofreerev** [[https://dev1.gofreerev.com]] (betatest)
