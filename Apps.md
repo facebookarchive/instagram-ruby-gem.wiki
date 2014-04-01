@@ -23,3 +23,4 @@
 - **Chirpify** [[https://www.chirpify.com]]
 - **Iya Eko** [[http://www.iyaeko.com]]
 - **Gofreerev** [[https://dev1.gofreerev.com]] (betatest)
+- **vivi.io** [[http://www.vivi.io]]
