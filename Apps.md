@@ -25,3 +25,4 @@
 - **Iya Eko** [[http://www.iyaeko.com]]
 - **Gofreerev** [[https://dev1.gofreerev.com]] (betatest)
 - **vivi.io** [[http://www.vivi.io]]
+- **shelvies.com** [[http//www.shelvies.com]] ( Marketplace for Instagram-Based Online Stores )
