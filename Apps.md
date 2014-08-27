@@ -9,7 +9,7 @@
 - **Quotagram** [[http://quotagram.com/]]
 - **ImageSnap** [[https://www.imagesnap.com/]]
 - **NerdNearby** [[http://nerdnearby.com]]
-- **Beautigram** [[http://www.beautigram.com]]
+- **Beautigram** [[http://www.beautigram.com]] (caution: redirecting to other URIs presenting spam-like content)
 - **InstaSearches** [[http://instasearch.es]] (in progress)
 - **Fixgram** [[http://fixgram.com.br]] (in progress)
 - **Socialatte: ❤ Coffee** [[http://socialatte.com]] (in progress)
