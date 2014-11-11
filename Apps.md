@@ -1,4 +1,4 @@
-- **ImageRelay:** [[http://www.imagerelay.com/]] (Digital Asset Management for everyone)
+- **ImageRelay:** [[http://www.imagerelay.com/]] (Digital Asset Management)
 - **41studio:** [[http://www.41studio.com/]]  
 - **Beam:** [[http://beam-team.herokuapp.com/]]  
 - **Sideqik:** [[http://sideqik.com]]  
