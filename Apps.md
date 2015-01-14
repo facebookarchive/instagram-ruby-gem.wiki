@@ -19,7 +19,6 @@
 - **Instasale:** [[http://instasale.co]] (in progress)
 - **LearnTribe** [[http://learntribe.com]] (in progress)
 - **Shayon.me** [[http://shayon.me]] (personal-site) 
-- **Nooklyn.com** [[http://nooklyn.com]] (real estate)
 - **Flights With Friends** [[http://www.flightswithfriends.com]] (group travel planning)
 - **Jorge Coca** [[http://www.jorgecoca.com]] (personal site)
 - **GramGoods** [[http://gramgoods.com]]
