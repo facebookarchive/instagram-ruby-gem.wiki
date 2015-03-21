@@ -29,3 +29,4 @@
 - **vivi.io** [[http://www.vivi.io]]
 - **Shelvies** [[http://www.shelvies.com]] ( Marketplace for Instagram-Based Online Stores )
 - **Postercat:** [[http://www.postercat.io/]]
+- **sQuiddio:** [[http://squidd.io/]]
