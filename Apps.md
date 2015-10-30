@@ -5,15 +5,10 @@
 - **41studio:** [[http://www.41studio.com/]]  
 - **Beam:** [[http://beam-team.herokuapp.com/]]  
 - **Sideqik:** [[http://sideqik.com]]  
-- **Instagame:** [[https://instaga.me]]  
-- **Social Invaders** [[https://socialinvaders.com/]]
-- **InstaWedding:** [[http://instawedding.herokuapp.com/]] (live wedding pictures)
 - **Yar** [[http://yar.com]] (in progress)
 - **Instagre.at** [[http://instagre.at]] (in progress)
-- **Quotagram** [[http://quotagram.com/]]
 - **ImageSnap** [[https://www.imagesnap.com/]]
 - **NerdNearby** [[http://nerdnearby.com]]
-- **Beautigram** [[http://www.beautigram.com]] (caution: redirecting to other URIs presenting spam-like content)
 - **InstaSearches** [[http://instasearch.es]] (in progress)
 - **Fixgram** [[http://fixgram.com.br]] (in progress)
 - **Socialatte: ❤ Coffee** [[http://socialatte.com]] (in progress)
@@ -22,7 +17,6 @@
 - **Shayon.me** [[http://shayon.me]] (personal-site) 
 - **Flights With Friends** [[http://www.flightswithfriends.com]] (group travel planning)
 - **Jorge Coca** [[http://www.jorgecoca.com]] (personal site)
-- **GramGoods** [[http://gramgoods.com]]
 - **Nudge** [[http://www.getnudgeapp.com]]
 - **Chirpify** [[https://www.chirpify.com]]
 - **Iya Eko** [[http://www.iyaeko.com]]
@@ -30,5 +24,13 @@
 - **vivi.io** [[http://www.vivi.io]]
 - **Shelvies** [[http://www.shelvies.com]] ( Marketplace for Instagram-Based Online Stores )
 - **Postercat:** [[http://www.postercat.io/]]
-- **sQuiddio:** [[http://squidd.io/]]
 - **Sales Prodigy:** [[http://www.salesprodigy.com/]]
+
+###These sites are no longer available:
+- **Instagame:** [[https://instaga.me]]
+- **Social Invaders** [[https://socialinvaders.com/]]
+- **InstaWedding:** [[http://instawedding.herokuapp.com/]] (live wedding pictures)
+- **Quotagram** [[http://quotagram.com/]]
+- **Beautigram** [[http://www.beautigram.com]] (caution: redirecting to other URIs presenting spam-like content)
+- **GramGoods** [[http://gramgoods.com]]
+- **sQuiddio:** [[http://squidd.io/]]
