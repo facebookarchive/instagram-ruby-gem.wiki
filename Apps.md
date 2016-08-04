@@ -16,7 +16,6 @@
 - **LearnTribe** [[http://learntribe.com]] (in progress)
 - **Shayon.me** [[http://shayon.me]] (personal-site) 
 - **Flights With Friends** [[http://www.flightswithfriends.com]] (group travel planning)
-- **Jorge Coca** [[http://www.jorgecoca.com]] (personal site)
 - **Nudge** [[http://www.getnudgeapp.com]]
 - **Chirpify** [[https://www.chirpify.com]]
 - **Iya Eko** [[http://www.iyaeko.com]]
@@ -36,3 +35,4 @@
 - **Beautigram** [[http://www.beautigram.com]] (caution: redirecting to other URIs presenting spam-like content)
 - **GramGoods** [[http://gramgoods.com]]
 - **sQuiddio:** [[http://squidd.io/]]
+- **Jorge Coca** [[http://www.jorgecoca.com]] (personal site)
