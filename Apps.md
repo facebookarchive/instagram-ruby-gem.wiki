@@ -26,6 +26,7 @@
 - **Sales Prodigy:** [[http://www.salesprodigy.com/]]
 - **Page365.net** [[http://get.page365.net/]] (in progress)
 - **PlateCulture** [[https://plateculture.com/]]
+- **LinkMy.Photos** [[https://linkmy.photos/]]
 
 ###These sites are no longer available:
 - **Instagame:** [[https://instaga.me]]
